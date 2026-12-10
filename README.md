@@ -1,4 +1,4 @@
-# 孟子涵的两封信
+# 材料里的文字内容都复制到这啦，也就是给所有人写的信和给巡视组的版本
 
 [中文来信](#letter-zh) · [给巡视组的情况说明](#statement-zh) · **[Read both letters in English ↓](#english)**
 
